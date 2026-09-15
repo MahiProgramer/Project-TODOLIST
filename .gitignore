@@ -1,0 +1,22 @@
+# File konfigurasi lokal
+.env
+.env.*
+config.local.php
+database.local.php
+
+# Folder/cache sementara
+tmp/
+temp/
+cache/
+
+# File sistem Windows
+Thumbs.db
+desktop.ini
+
+# File editor
+.vscode/
+
+# Arsip project
+*.zip
+*.rar
+*.7z
